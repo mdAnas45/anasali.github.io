@@ -10,6 +10,14 @@ I am passionate about transforming raw data into meaningful insights and buildin
 
 Currently seeking internship or entry-level opportunities to apply my analytical skills to real-world business problems.
 
+🔗 Connect With Me
+
+💻 GitHub: https://github.com/mdAnas45
+
+🔗 LinkedIn: https://www.linkedin.com/in/md-anas-ali-7a2b4235a
+
+📧 Email: ak714291@gmail.com
+
 🎓 Education
 
 BSc in Statistics (Running, 2nd Year)
@@ -89,7 +97,6 @@ Used Pandas and NumPy for trend analysis
 Created forecasting visualizations using Matplotlib and Seaborn
 
 Applied basic time-series concepts for business data
-Github link:https://github.com/mdAnas45
 
 🚀 Career Goal
 
