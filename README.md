@@ -1,81 +1,84 @@
-👋 Md Anas Ali
+👋 Hi, I'm Md Anas Ali
 
-Aspiring Data Analyst | BSc in Statistics (2nd Year) | Dhaka College
+🎓 BSc in Statistics (2nd Year), Dhaka College
+📊 Aspiring Data Analyst | Data Enthusiast | Problem Solver
 
-📌 About Me
+🚀 About Me
 
-I am an aspiring Data Analyst with a strong foundation in Statistics and hands-on experience in data analysis tools such as Excel, Power BI, SQL, and Python.
+I am a Statistics student passionate about transforming raw data into meaningful business insights.
+With hands-on experience in Excel, Power BI, SQL, and Python, I enjoy building dashboards, analyzing trends, and solving real-world business problems using data.
 
-I am passionate about transforming raw data into meaningful insights and building interactive dashboards that support data-driven decision-making.
-
-Currently seeking internship or entry-level opportunities to apply my analytical skills to real-world business problems.
+I am currently seeking internship or entry-level opportunities in Data Analytics.
 
 🔗 Connect With Me
-
-💻 GitHub: mdAnas45
-
-🔗 LinkedIn: Md Anas Ali
-
-📧 Email: ak714291@gmail.com
-
-🎓 Education
-
-BSc in Statistics (Running, 2nd Year)
-Dhaka College
-
-HSC Batch: 2023
-
+<p align="left"> <a href="https://github.com/mdAnas45" target="_blank"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> </a> <a href="https://www.linkedin.com/in/md-anas-ali-7a2b4235a" target="_blank"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/> </a> <a href="mailto:ak714291@gmail.com"> <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/> </a> </p>
 🛠️ Technical Skills
+📊 Data Analysis & BI
 
-Excel (Advanced)
 
-Power BI (Advanced)
 
-MySQL & PostgreSQL
 
-Python (Pandas, NumPy, Matplotlib, Seaborn)
+🗄️ Databases
 
-Data Cleaning
 
-Data Visualization
 
-Basic Time Series Analysis
 
-📊 Projects
+🐍 Programming
+
+
+
+
+
+
+
+
+
+
+📊 Featured Projects
 🔹 HR Attrition Analysis (Excel)
 
-Analyzed employee attrition trends
+Employee attrition trend analysis
 
-Built interactive dashboards using Pivot Tables and KPIs
+KPI dashboard using Pivot Tables
+
+Business-driven insights
 
 🔹 E-commerce Sales Analysis (Excel)
 
-Performed sales trend and profitability analysis
+Revenue & profitability analysis
 
-Created interactive reports for business insights
+Interactive reporting dashboard
 
 🔹 Meta Ads Analysis (Power BI)
 
-Developed dashboard to evaluate campaign performance
+Campaign performance dashboard
 
-Analyzed CTR, CPC, ROI, and conversion metrics
+CTR, CPC, ROI analysis
 
 🔹 Cohort Analysis (Power BI)
 
-Created customer retention and lifecycle dashboards
+Customer retention tracking
 
-Used DAX for retention and churn calculations
+DAX-based lifecycle analysis
 
 🔹 RMG Production Analysis (Power BI)
 
-Designed dashboards for production efficiency tracking
+Production efficiency monitoring
 
-Monitored operational KPIs
+Operational KPI visualization
 
 🔹 Urban Sales Analysis (PostgreSQL)
 
-Wrote SQL queries for aggregation and trend analysis
+SQL-based aggregation & trend analysis
 
 🔹 Time Series Analysis (Python)
 
-Applied trend analysis and basic forecasting visualization
+Trend detection
+
+Basic forecasting visualization
+
+📈 GitHub Stats
+<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=mdAnas45&show_icons=true&theme=tokyonight"/> </p> <p align="center"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdAnas45&layout=compact&theme=tokyonight"/> </p>
+🎯 Career Goal
+
+To build a strong career in Data Analytics and Data Science by continuously improving my analytical and statistical expertise and solving real-world business problems using data.
