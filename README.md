@@ -1,6 +1,6 @@
 👋 Hi, I'm Md Anas Ali
 
-🎓 BSc in Statistics (2nd Year), Dhaka College
+🎓 BSc in Statistics, Dhaka College
 📊 Aspiring Data Analyst | Data Enthusiast | Problem Solver
 
 🚀 About Me
